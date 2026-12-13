@@ -1,0 +1,21 @@
+RINGKASAN HASIL - Decision Tree Diabetes Melitus Tipe 2
+=======================================================
+Jumlah data      : 200 (training 160, testing 40)
+Parameter        : criterion=entropy, splitter=best, max_depth=None,
+                   min_samples_split=4, min_samples_leaf=10
+
+K-Fold Cross Validation (K=5):
+  Fold 1: 1.000
+  Fold 2: 0.900
+  Fold 3: 1.000
+  Fold 4: 0.900
+  Fold 5: 0.975
+  Rata-rata: 0.955
+
+Confusion Matrix: TP=73, FP=2, FN=7, TN=118
+Akurasi : 0.955
+Presisi : 0.959
+Recall  : 0.948
+F1-score: 0.953
+
+Akurasi pada 40 data uji: 1.000
